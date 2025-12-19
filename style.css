@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+}
+
+#ui {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  z-index: 10;
+  background: rgba(0,0,0,0.35);
+  padding: 10px;
+  border-radius: 8px;
+  min-width: 260px;
+}
+
+#title { font-weight: bold; margin-bottom: 6px }
+
+/* make canvas fill */
+canvas { display:block }
+
+/* Debug overlay for errors and run-server messaging */
+#debug {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  max-width: 420px;
+  background: rgba(0,0,0,0.85);
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  z-index: 9999;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.6);
+}
+
+#debug.warning { background: rgba(200,140,0,0.95); color: #fff }
+#debug.error { background: rgba(180,30,30,0.95); color: #fff }
+#debug a { color: #fff; text-decoration: underline }
